@@ -1,0 +1,29 @@
+name: water_tanker_mvp
+description: Water tanker booking and live tracking MVP app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.10.0
+  firebase_auth: ^6.5.2
+  cloud_firestore: ^6.5.0
+  google_maps_flutter: ^2.17.1
+  geolocator: ^14.0.2
+  permission_handler: ^12.0.3
+  intl: any
+  uuid: any
+  excel: ^4.0.6
+  path_provider: ^2.1.4
+  share_plus: ^10.0.0
+  image_picker: ^1.1.2
+  firebase_storage: 13.4.2
+
+flutter:
+  uses-material-design: true
+dev_dependencies:
+  flutter_lints: ^6.0.0
